@@ -1,6 +1,6 @@
 # Hi there 👋
 
-My name is **Arsen Ismailov**. I'm a developer focused on **AI/ML**, **competitive programming**, and **CTF**, and I'm **open to new projects and positions**.
+My name is **Arsen Ismailov**. I am a developer from Astana, with a focus on **AI/ML**. I participate in hackathons, competitive programming contests (**ICPC**), and **CTF** (Capture the flag) Cybersecurity competitions. **Open to new projects, collaborations and positions🙌** .
 
 ## Certificates
 
